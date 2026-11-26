@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mitrajsinh Chavda | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navbar */
+    header {
+      background: rgba(15, 23, 42, 0.95);
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid #1e293b;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    nav a {
+      margin-left: 22px;
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 85px 8% 70px;
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p.tagline {
+      font-size: 1.15rem;
+      color: #94a3b8;
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 11px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn-primary {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    .btn-primary:hover {
+      background: #0ea5e9;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    .btn-outline:hover {
+      background: rgba(56, 189, 248, 0.1);
+      transform: translateY(-2px);
+    }
+
+    /* Sections */
+    section {
+      padding: 55px 8%;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    h2.section-title {
+      font-size: 1.75rem;
+      margin-bottom: 24px;
+      color: #38bdf8;
+      border-left: 4px solid #38bdf8;
+      padding-left: 12px;
+    }
+
+    /* About */
+    .about-card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      color: #cbd5e1;
+      font-size: 1rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill-badge {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 500;
+      color: #e2e8f0;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #1e293b;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #334155;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-card h3 {
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .project-link {
+      color: #38bdf8;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Education */
+    .edu-card {
+      background: #1e293b;
+      padding: 22px 25px;
+      border-radius: 12px;
+      border-left: 4px solid #38bdf8;
+    }
+
+    .edu-card h3 {
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .edu-card p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 35px 8%;
+      margin-top: 40px;
+      border-top: 1px solid #1e293b;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 14px;
+    }
+
+    .social-links a {
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Mitrajsinh.</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Hi, I'm <span>Mitrajsinh Chavda</span></h1>
+    <p class="tagline">BCA Student | Frontend Web Developer | Tech Enthusiast</p>
+    <div class="btn-group">
+      <a href="https://www.linkedin.com/in/mitrajsinh-chavda-33b3ba452/" target="_blank" class="btn btn-primary">LinkedIn Profile</a>
+      <a href="https://github.com/mituchavda1009-dotcom" target="_blank" class="btn btn-outline">GitHub Profile</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-card">
+      I am a Bachelor of Computer Applications (BCA) student at Shree Swaminarayan Institute of Technology (GTU), based in Gujarat, India. I enjoy building clean, responsive web applications and learning core computer science concepts including Java, Operating Systems, Database Management, and Version Control.
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-badge">HTML5</div>
+      <div class="skill-badge">CSS3</div>
+      <div class="skill-badge">JavaScript</div>
+      <div class="skill-badge">Core Java (OOP)</div>
+      <div class="skill-badge">Git &amp; GitHub</div>
+      <div class="skill-badge">DBMS</div>
+      <div class="skill-badge">Computer Networks</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div>
+          <h3>Ghar ka Vaidya</h3>
+          <p>A web application designed to preserve and share traditional Indian home remedies, built using HTML, CSS, JavaScript, and the Web Speech API.</p>
+        </div>
+        <a href="https://github.com/mituchavda1009-dotcom/ghar-ka-vaidya" target="_blank" class="project-link">View on GitHub &rarr;</a>
+      </div>
+
+      <div class="project-card">
+        <div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive single-page developer portfolio showcasing my projects, skills, education, and social profiles.</p>
+        </div>
+        <a href="https://github.com/mituchavda1009-dotcom" target="_blank" class="project-link">View Source &rarr;</a>
+      </div>
+
+      <div class="project-card">
+        <div>
+          <h3>Git &amp; Version Control Practice</h3>
+          <p>Hands-on repositories demonstrating branching, commits, local-to-remote GitHub workflows, and academic coding exercises.</p>
+        </div>
+        <a href="https://github.com/mituchavda1009-dotcom/github-version-control-" target="_blank" class="project-link">Explore Repo &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="edu-card">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p>Shree Swaminarayan Institute of Technology (SSIT) — Gujarat Technological University (GTU)</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/mitrajsinh-chavda-33b3ba452/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/mituchavda1009-dotcom" target="_blank">GitHub</a>
+      <a href="mailto:mituchavda1009@gmail.com">Email Me</a>
+    </div>
+    <p>&copy; 2026 Mitrajsinh Chavda. Built with HTML &amp; CSS.</p>
+  </footer>
+
+</body>
+</html>
